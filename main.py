@@ -4,6 +4,8 @@
 # Output file: one line per instance, the fewest subsets covering
 # 0..U-1, or -1 when some element is in no subset.
 #
+# Gate: read /input/<id>.in, write /output/<id>.out, one plain
+# decimal answer per line (minimum subsets, or -1), LF-terminated.
 # Method: subsets as bit masks (U <= 40). Dominated subsets are
 # dropped and elements renumbered rarest-first, so the lowest set bit
 # of the uncovered mask is a good branching element. A lower bound
